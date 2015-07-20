@@ -17,7 +17,7 @@ Students find it difficult to communicate scientific ideas with relevant terms a
 
 Questioning the scientific concepts and finding answers for them is the root of scientific patterns which are tested in labs. Students' abstract thinking is concretized through practical experiments for relating theory and experiment. Students need to exercise their brain to question a concept and find out its answer through step by step approach and analysis.
 
-Students who struggle despite all the instructions can access online Science tutoring help and ace their lab work with ease. [**Online Science tutors**](http://www.eduniche.com/Science-online-tutoring/) guide students in writing lab reports, preparing for lab classes and getting insights about topics in Science. Their one on one tutoring sessions is focused on the learning difficulties of students in lab classes with suitable remedies.
+Students who struggle despite all the instructions can access online Science tutoring help and ace their lab work with ease. [Online Science tutors](http://www.eduniche.com/Science-online-tutoring/) guide students in writing lab reports, preparing for lab classes and getting insights about topics in Science. Their one on one tutoring sessions is focused on the learning difficulties of students in lab classes with suitable remedies.
 
 **Conclusion**
 
